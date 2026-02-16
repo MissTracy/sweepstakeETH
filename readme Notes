@@ -1,1 +1,41 @@
 
+# 🎰 ERC20 Lottery Smart Contract
+
+A simple decentralized lottery where users lock ERC20 tokens into a pool. After 10 minutes, a random winner is selected and receives all tokens in the vault.
+
+### Features
+
+Users deposit (lock) ERC20 tokens into the lottery
+
+Tokens are locked for 10 minutes
+
+Random winner is selected after lock period
+
+Winner receives 100% of the pool
+
+Lottery can be reset for the next round
+
+### How It Works
+
+User approves tokens to the contract
+
+User enters lottery with enterLottery(amount)
+
+Tokens are locked in the contract
+
+After 10 minutes, anyone can call drawWinner()
+
+One random player wins all tokens
+
+
+### Tech Stack
+
+Solidity ^0.8.20
+
+OpenZeppelin ERC20 Interface
+
+Hardhat
+
+### Deployment
+
+Deploy by passing the ERC20 token address to the constructor.
