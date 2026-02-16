@@ -1,0 +1,446 @@
+{
+  "manifestVersion": "3.2",
+  "proxies": [
+    {
+      "address": "0xfDDaB08150C791e149e35219cbA25780A7fE3C50",
+      "txHash": "0x71916bd57eaa5348a5a6df6389378a29ec3451644dee2eee1385fe4dee905e32",
+      "kind": "uups"
+    }
+  ],
+  "impls": {
+    "65d7e7ea0f43381290c11985dcd7f528642bc3109231b41a58a820e0d8da5e10": {
+      "address": "0x5F0D358FF8c50445bb0C43D9208E9Ef6E967C7c5",
+      "txHash": "0xc57e8b9cdd8fa49675e33e35d6fe761e7e8553b457d645290e85b733aa74b81b",
+      "layout": {
+        "solcVersion": "0.8.28",
+        "storage": [
+          {
+            "label": "roundId",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint256",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:11"
+          },
+          {
+            "label": "roundStart",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:12"
+          },
+          {
+            "label": "participants",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_address_payable)dyn_storage",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:16"
+          },
+          {
+            "label": "hasJoined",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:17"
+          },
+          {
+            "label": "rewardHistory",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_uint256,t_address_payable)",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:18"
+          },
+          {
+            "label": "coordinator",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_contract(VRFCoordinatorV2Interface)95",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:21"
+          },
+          {
+            "label": "keyHash",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_bytes32",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:22"
+          },
+          {
+            "label": "subscriptionId",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_uint64",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:23"
+          },
+          {
+            "label": "callbackGasLimit",
+            "offset": 8,
+            "slot": "7",
+            "type": "t_uint32",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:24"
+          },
+          {
+            "label": "vrfRequestId",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_uint256",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:25"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)160_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)100_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)313_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_address_payable": {
+            "label": "address payable",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address_payable)dyn_storage": {
+            "label": "address payable[]",
+            "numberOfBytes": "32"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(VRFCoordinatorV2Interface)95": {
+            "label": "contract VRFCoordinatorV2Interface",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_address_payable)": {
+            "label": "mapping(uint256 => address payable)",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "d79c132279866631071b7d86fc0d2790e5edd59bebfd7f318e3e4c182ba05a22": {
+      "address": "0x1438134D905CcE3613C081737E90443911e5f5B4",
+      "txHash": "0x5e8d74a99527505ff769bf04f7f9717fcbfd6bb27e260d254c6f9787ae05b7f9",
+      "layout": {
+        "solcVersion": "0.8.28",
+        "storage": [
+          {
+            "label": "roundId",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint256",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:11"
+          },
+          {
+            "label": "roundStart",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:12"
+          },
+          {
+            "label": "participants",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_address_payable)dyn_storage",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:16"
+          },
+          {
+            "label": "hasJoined",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:17"
+          },
+          {
+            "label": "rewardHistory",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_uint256,t_address_payable)",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:18"
+          },
+          {
+            "label": "coordinator",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_contract(VRFCoordinatorV2Interface)95",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:21"
+          },
+          {
+            "label": "keyHash",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_bytes32",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:22"
+          },
+          {
+            "label": "subscriptionId",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_uint64",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:23"
+          },
+          {
+            "label": "callbackGasLimit",
+            "offset": 8,
+            "slot": "7",
+            "type": "t_uint32",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:24"
+          },
+          {
+            "label": "vrfRequestId",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_uint256",
+            "contract": "EthRewardPool",
+            "src": "contracts/sweepstakeRETH.sol:25"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)160_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)100_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)313_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_address_payable": {
+            "label": "address payable",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address_payable)dyn_storage": {
+            "label": "address payable[]",
+            "numberOfBytes": "32"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(VRFCoordinatorV2Interface)95": {
+            "label": "contract VRFCoordinatorV2Interface",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_address_payable)": {
+            "label": "mapping(uint256 => address payable)",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
